@@ -1,0 +1,6 @@
+.env
+*.log
+report_*.txt
+top30_*.json
+__pycache__/
+*.pyc
